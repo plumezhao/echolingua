@@ -1,0 +1,67 @@
+// ============================================================
+// LEVELS: EN-C4 CEFR B2 进阶流利与美式连读弱读（4 关，共 42 题）
+// 规范：General American；统一 /ɛ/、保留长音 ː、闪音 t 标 /ɾ/；
+//       语法关使用 sentence_order、fill_blank 与连读弱读 audioText 听辨；
+//       答题中不显示中文释义；EN-C4-04 为英语路径 B2 总毕业考；
+//       所有 lexemeId 均已存在于词库
+// ============================================================
+
+export const LEVEL_QUESTIONS = {
+  // EN-C4-01: B2 商务外刊高频词 (qCount: 10)
+  'EN-C4-01': [
+    { qid:'c401_1', type:'audio_pick', prompt:'听目标词，选出你听到的 B2 商务高频词：', lexemeId:'en_strategy', phoneme:'CEFR B2', options:['strategy','structure','strength','stretch'], answer:0, flapHint:true, explain:'strategy /ˈstræɾədʒi/ 美音中 t 轻弹为闪音 /ɾ/，词尾 g 软化为 /dʒ/。' },
+    { qid:'c401_2', type:'audio_pick', prompt:'听目标词，选出你听到的单词：', lexemeId:'en_negotiate', phoneme:'CEFR B2', options:['navigate','negotiate','motivate','nominate'], answer:1, explain:'negotiate /nɪˈɡoʊʃieɪt/ 第二音节重读，ti 发 /ʃi/。' },
+    { qid:'c401_3', type:'audio_pick', prompt:'听目标词，选出你听到的单词（注意美音省 /j/）：', lexemeId:'en_revenue', phoneme:'CEFR B2', options:['review','reserve','revenue','relevant'], answer:2, explain:'美音 revenue /ˈrɛvənuː/ 首音节重读，词尾 n 后省略 /j/ 读 /nuː/。' },
+    { qid:'c401_4', type:'fill_blank', prompt:'根据商务语境，选出最贴切的 B2 动词填空：', sentence:'We ___ with local travel agencies on graduation gift sets.', lexemeId:'en_collaborate', phoneme:'B2 商务', options:['collaborated','contradicted','compressed','converted'], answer:0, explain:'collaborate with + 合作方，表示“与……协作”。' },
+    { qid:'c401_5', type:'fill_blank', prompt:'根据效率语境，选出最贴切的 B2 动词填空：', sentence:'Always ___ due reviews before adding new cards.', lexemeId:'en_prioritize', phoneme:'B2 商务', options:['postpone','prioritize','prescribe','pretend'], answer:1, explain:'prioritize /praɪˈɔːrətaɪz/ 表示“优先处理”。' },
+    { qid:'c401_6', type:'fill_blank', prompt:'根据财务语境，选出最贴切的 B2 名词填空：', sentence:'Check the profit ___ after adding local delivery fees.', lexemeId:'en_margin', phoneme:'B2 财务', options:['mission','manuscript','margin','milestone'], answer:2, explain:'profit margin 是外刊与商务高频固定搭配，表示“利润率”。' },
+    { qid:'c401_7', type:'fill_blank', prompt:'根据项目管理语境，选出最贴切的 B2 名词填空：', sentence:'Keep the event booth within our monthly ___.', lexemeId:'en_budget', phoneme:'B2 财务', options:['bridge','bundle','battery','budget'], answer:3, explain:'within our monthly budget 表示“控制在月度预算内”。' },
+    { qid:'c401_8', type:'fill_blank', prompt:'根据决策语境，选出最贴切的 B2 动词填空：', sentence:'We need to ___ three courier platforms before picking one.', lexemeId:'en_evaluate', phoneme:'B2 商务', options:['evaluate','entertain','expose','extend'], answer:0, explain:'evaluate /ɪˈvæljueɪt/ 表示“评估/评价”。' },
+    { qid:'c401_9', type:'dictation', prompt:'B2 商务高频词听写（音标提示：/ˈɑːptəmaɪz/）：', lexemeId:'en_optimize', phoneme:'CEFR B2', answerText:'optimize', explain:'optimize /ˈɑːptəmaɪz/：美式拼写用 -ize。' },
+    { qid:'c401_10', type:'dictation', prompt:'B2 商务高频词听写（音标提示：/ˈmaɪlstoʊn/）：', lexemeId:'en_milestone', phoneme:'CEFR B2', answerText:'milestone', explain:'milestone /ˈmaɪlstoʊn/：mile + stone 合成词。' }
+  ],
+
+  // EN-C4-02: B2 高阶否定前缀：in-/im-/il-/ir-/dis-/mis- (qCount: 10)
+  'EN-C4-02': [
+    { qid:'c402_1', type:'fill_blank', prompt:'【前缀 in-】填入 efficient 的否定反义形容词：', sentence:'Switching between five separate apps felt very ___. (efficient)', lexemeId:'en_inefficient', phoneme:'prefix-in', answerText:'inefficient', explain:'in- + efficient → inefficient /ˌɪnɪˈfɪʃənt/。' },
+    { qid:'c402_2', type:'fill_blank', prompt:'【前缀 in-】填入 accurate 的否定反义形容词：', sentence:'Flag any ___ audio so we can replace it later. (accurate)', lexemeId:'en_inaccurate', phoneme:'prefix-in', answerText:'inaccurate', explain:'in- + accurate → inaccurate /ɪnˈækjərət/。' },
+    { qid:'c402_3', type:'fill_blank', prompt:'【前缀 im-（p/b/m 前）】填入 patient 的否定反义形容词：', sentence:'Do not get ___ with tricky minimal pairs. (patient)', lexemeId:'en_impatient', phoneme:'prefix-im', answerText:'impatient', explain:'词根以 p/b/m 开头时，in- 同化为双唇鼻音 im-：impatient /ɪmˈpeɪʃənt/。' },
+    { qid:'c402_4', type:'fill_blank', prompt:'【前缀 il-（l 前）】填入 legal 的否定反义形容词：', sentence:'Parking inside the yellow box is ___ here. (legal)', lexemeId:'en_illegal', phoneme:'prefix-il', answerText:'illegal', explain:'词根以 l 开头时，in- 同化为 il-：illegal /ɪˈliːɡəl/。' },
+    { qid:'c402_5', type:'fill_blank', prompt:'【前缀 ir-（r 前）】填入 regular 的否定反义形容词：', sentence:'English has several common ___ sight words. (regular)', lexemeId:'en_irregular', phoneme:'prefix-ir', answerText:'irregular', explain:'词根以 r 开头时，in- 同化为 ir-：irregular /ɪˈrɛɡjəlɚ/。' },
+    { qid:'c402_6', type:'fill_blank', prompt:'【前缀 ir-（r 前）】填入 relevant 的否定反义形容词：', sentence:'Skip ___ details and get straight to the point. (relevant)', lexemeId:'en_irrelevant', phoneme:'prefix-ir', answerText:'irrelevant', explain:'ir- + relevant → irrelevant /ɪˈrɛləvənt/。' },
+    { qid:'c402_7', type:'fill_blank', prompt:'【前缀 dis-（反向/断开）】填入 connect 的反向动词：', sentence:'The app keeps working even if you ___ Wi-Fi. (connect)', lexemeId:'en_disconnect', phoneme:'prefix-dis', answerText:'disconnect', explain:'dis- 表示“分开/取消/反向”：connect → disconnect /ˌdɪskəˈnɛkt/。' },
+    { qid:'c402_8', type:'fill_blank', prompt:'【前缀 mis-（错误地）】填入 pronounce 的“读错音”动词：', sentence:'Many learners ___ the silent p in receipt. (pronounce)', lexemeId:'en_mispronounce', phoneme:'prefix-mis', answerText:'mispronounce', explain:'mis-(错) + pronounce(发音) → mispronounce /ˌmɪsprəˈnaʊns/。' },
+    { qid:'c402_9', type:'rule_choice', prompt:'记忆 in- / im- / il- / ir- 四个否定前缀变形，最省力的发音同化规律是？', lexemeId:'en_irresponsible', phoneme:'in-/im-/il-/ir-', options:['按词根首字母就近同化：p/b/m 前用 im-(impractical)，l 前用 il-(illogical)，r 前用 ir-(irresponsible)，其余多用 in-(inconsistent)','四个前缀可以随意互换使用','il- 只用于名词，ir- 只用于动词','im- 只用于美式英语，in- 只用于英式英语'], answer:0, explain:'这是“发音省力同化”：双唇音前变 im-，边音前变 il-，卷舌音前变 ir-，一眼就能拼准。' },
+    { qid:'c402_10', type:'audio_pick', prompt:'听否定前缀派生词，选出你听到的单词：', lexemeId:'en_disadvantage', phoneme:'prefix-dis', options:['disadvantage','disappoint','discontinue','disconnect'], answer:0, explain:'dis-(无/反) + advantage → disadvantage /ˌdɪsədˈvæntɪdʒ/。' }
+  ],
+
+  // EN-C4-03: B2 虚拟语气与美式连读弱读（语法与语流关，qCount: 10）
+  'EN-C4-03': [
+    { qid:'c403_1', type:'sentence_order', prompt:'【第二条件句/现在虚拟】点击词块按正确语序组句：', lexemeId:'en_time', phoneme:'虚拟语气', options:['more time,','I would','If I had','read every night.'], answerText:'If I had more time, I would read every night.', explain:'与现在事实相反的虚拟条件句：If + 主语 + 动词过去式(had)，主句用 would + 动词原形。' },
+    { qid:'c403_2', type:'fill_blank', prompt:'【现在虚拟 be 动词】填入正式虚拟语气中的 be 动词形式：', sentence:'If I ___ you, I would start with ten minutes a day. (be)', lexemeId:'en_habit', phoneme:'虚拟语气', answerText:'were', explain:'虚拟条件句中 be 动词不论人称习惯用 were（If I were you）。' },
+    { qid:'c403_3', type:'sentence_order', prompt:'【第三条件句/过去虚拟】点击词块按正确语序组句：', lexemeId:'en_early', phoneme:'虚拟语气', options:['earlier,','we would have','If we had left','caught the train.'], answerText:'If we had left earlier, we would have caught the train.', explain:'与过去事实相反的虚拟：If + had + 过去分词(left)，主句用 would have + 过去分词(caught)。' },
+    { qid:'c403_4', type:'fill_blank', prompt:'【虚拟语气 wish】用括号内动词 speak 的正确虚拟形式填空：', sentence:'I wish I ___ fluent Malay at the night market. (speak)', lexemeId:'en_speak', phoneme:'虚拟语气', answerText:'spoke', explain:'wish 后接与现在事实相反的愿望，从句动词退一格用过去式 spoke。' },
+    { qid:'c403_5', type:'fill_blank', prompt:'【虚拟语气主句】选出与过去虚拟条件句匹配的主句动词结构：', sentence:'If the rider had called earlier, I ___ waited at the lobby.', lexemeId:'en_wait', phoneme:'虚拟语气', options:['would have','will have','would','had'], answer:0, explain:'从句是 had called（过去虚拟），主句须用 would have + 过去分词(waited)。' },
+    { qid:'c403_6', type:'audio_pick', prompt:'【美式弱读 wanna】听自然美式口语整句，选出其对应标准书面写法：', lexemeId:'en_want', audioText:'I want to learn ten new words today.', phoneme:'wanna 弱读', options:['I want to learn ten new words today.','I went to learn ten new words today.','I won’t learn ten new words today.','I waited to learn ten new words today.'], answer:0, explain:'美式自然语流中 want to 常连读弱化为 /ˈwɑːnə/（wanna），听懂语流后书面仍须写标准 want to。' },
+    { qid:'c403_7', type:'audio_pick', prompt:'【美式弱读 gonna】听自然美式口语整句，选出其对应标准书面写法：', lexemeId:'en_go', audioText:'We are going to visit Bangkok next month.', phoneme:'gonna 弱读', options:['We went to visit Bangkok next month.','We are going to visit Bangkok next month.','We got to visit Bangkok next month.','We want to visit Bangkok next month.'], answer:1, explain:'going to + 动词原形在美式口语中常弱读为 /ˈɡʌnə/（gonna），但只用于表将来，不用于地点介词 to。' },
+    { qid:'c403_8', type:'audio_pick', prompt:'【美式辅元连读 + 闪音】听自然美式口语整句，选出听到的完整表达：', lexemeId:'en_water', audioText:'Could you get a bottle of warm water?', phoneme:'辅元连读+/ɾ/', options:['Could you get a box of warm coffee?','Could you get a bag of cold water?','Could you get a bottle of warm water?','Could you give a bottle of warm water?'], answer:2, flapHint:true, explain:'美音中 get a 连读成 /ˈɡɛɾə/（跨词闪音），bottle of 连读成 /ˈbɑːɾələv/。' },
+    { qid:'c403_9', type:'rule_choice', prompt:'关于美式连读弱读（wanna / gonna / 辅元连读），下面哪条实战原则最准确？', lexemeId:'en_meeting', phoneme:'连读弱读原则', options:['听力必须听懂 gonna/wanna 及跨词辅元连读，但商务邮件与正式写作仍须写完整 going to / want to','正式邮件里应该直接写 wanna 和 gonna 才显得地道','美式英语只在单词内部有连读，词与词之间必须逐词停顿','gonna 可以代替任何地方的 going to（包括 going to school）'], answer:0, explain:'记住两条红线：① gonna 仅用于“going to + 动词”；② 听懂弱读、写用规范。' },
+    { qid:'c403_10', type:'sentence_order', prompt:'【礼貌虚拟请求】点击词块按正确语序组句：', lexemeId:'en_help', phoneme:'虚拟语气', options:['so helpful','It would be','if you could','confirm today.'], answerText:'It would be so helpful if you could confirm today.', explain:'would be + if you could 是职场最高频的委婉虚拟礼貌请求句式。' }
+  ],
+
+  // EN-C4-04: 英语路径 B2 总毕业考（覆盖 C1–C4 全部核心能力，qCount: 12）
+  'EN-C4-04': [
+    { qid:'c404_1', type:'audio_pick', prompt:'【B2 词根与卷舌】听目标词，选出你听到的单词：', lexemeId:'en_infrastructure', phoneme:'root-struct', options:['infrastructure','instruction','introduction','information'], answer:0, explain:'infra-(在下方) + struct(建造) + -ure → infrastructure /ˈɪnfrəstrʌktʃɚ/。' },
+    { qid:'c404_2', type:'audio_pick', prompt:'【B2 词根与闪音】听目标词，选出你听到的单词：', lexemeId:'en_productivity', phoneme:'root-duct + /ɾ/', options:['production','productivity','possibility','credibility'], answer:1, flapHint:true, explain:'pro-(向前) + duct(引导) + -ivity → productivity /ˌproʊdʌkˈtɪvəɾi/，美音含闪音 /ɾ/。' },
+    { qid:'c404_3', type:'fill_blank', prompt:'【B2 否定前缀】填入 consistent 的否定反义形容词：', sentence:'Mixing UK and US IPA symbols looks ___. (consistent)', lexemeId:'en_inconsistent', phoneme:'prefix-in', answerText:'inconsistent', explain:'in- + consistent → inconsistent /ˌɪnkənˈsɪstənt/。' },
+    { qid:'c404_4', type:'fill_blank', prompt:'【B2 否定前缀】填入前缀 mis- 构成的职场名词（沟通误会）：', sentence:'Clear written notes prevent rider ___. (communication)', lexemeId:'en_miscommunication', phoneme:'prefix-mis', answerText:'miscommunication', explain:'mis-(错) + communication → miscommunication /ˌmɪskəˌmjuːnɪˈkeɪʃən/。' },
+    { qid:'c404_5', type:'fill_blank', prompt:'【B2 商务词汇】选出最符合外刊语境的 B2 形容词：', sentence:'A ___ schedule fits busy workdays much better.', lexemeId:'en_flexible', phoneme:'CEFR B2', options:['flexible','illegal','impatient','destructive'], answer:0, explain:'a flexible schedule 表示“灵活的时间安排”。' },
+    { qid:'c404_6', type:'fill_blank', prompt:'【B2 商务词汇】选出最符合技术/运营语境的 B2 形容词：', sentence:'Local IndexedDB storage is fast and ___ offline.', lexemeId:'en_reliable', phoneme:'CEFR B2', options:['irrelevant','reliable','subjective','irregular'], answer:1, explain:'reliable /rɪˈlaɪəbəl/ 表示“可靠稳定的”。' },
+    { qid:'c404_7', type:'sentence_order', prompt:'【完成时 + 职场】点击词块按正确语序组句：', lexemeId:'en_collaborate', phoneme:'现在完成时', options:['with three','We have','local suppliers','collaborated','this year.'], answerText:'We have collaborated with three local suppliers this year.', explain:'have collaborated with + 合作对象 + 时间状语。' },
+    { qid:'c404_8', type:'sentence_order', prompt:'【被动语态 + 商务】点击词块按正确语序组句：', lexemeId:'en_budget', phoneme:'被动语态', options:['was approved','The monthly budget','by the manager','yesterday.'], answerText:'The monthly budget was approved by the manager yesterday.', acceptTexts:['The monthly budget was approved yesterday by the manager.'], explain:'过去被动语态：was approved by + 执行者。' },
+    { qid:'c404_9', type:'sentence_order', prompt:'【虚拟语气】点击词块按正确语序组句：', lexemeId:'en_strategy', phoneme:'虚拟语气', options:['If we had','a bigger budget,','we would expand','this campaign.'], answerText:'If we had a bigger budget, we would expand this campaign.', explain:'现在虚拟条件句：If + 过去式(had)，主句 would + 动词原形(expand)。' },
+    { qid:'c404_10', type:'fill_blank', prompt:'【定语从句】填入指人的关系代词：', sentence:'She is the manager ___ oversees all local gift suppliers.', lexemeId:'en_manager', phoneme:'定语从句', options:['who','which','where','whose'], answer:0, explain:'先行词 the manager 指人且在从句中作主语，用 who。' },
+    { qid:'c404_11', type:'dictation', prompt:'【总毕业听写 1】听音拼写该 B2 核心词（音标提示：/kənˈsɪstənt/）：', lexemeId:'en_consistent', phoneme:'CEFR B2', answerText:'consistent', explain:'consistent /kənˈsɪstənt/：con-(共同) + sist(站立) + -ent。' },
+    { qid:'c404_12', type:'dictation', prompt:'【总毕业听写 2】听音拼写该 B2 核心词（音标提示：/ɪˈfɪʃənt/）：', lexemeId:'en_efficient', phoneme:'CEFR B2', answerText:'efficient', explain:'efficient /ɪˈfɪʃənt/：ef-(出) + fic(做) + -ient。恭喜完成英语路径全部 111 关！' }
+  ]
+};
